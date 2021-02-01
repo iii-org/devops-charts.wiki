@@ -1,3 +1,7 @@
+Helm Chart 佈上去的 Workload 需要有這些 label：
+* project_name
+* branch
+
 Workload 名稱規則：`{{ Release Name }}-{{ 功能名稱 }}-{{ 各功能自行定義 }}`
 
 Container 名稱規則：`{{ Workload 名稱 }}-{{ 各功能自行定義 }}`
