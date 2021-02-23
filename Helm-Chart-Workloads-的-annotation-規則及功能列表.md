@@ -1,4 +1,4 @@
-Helm Chart 佈上去的 Workload 需要有這些 annotation：
+Helm Chart 佈上去的 Workload 會有這些 annotation：
 ```yaml
 iiidevops.org/project_name: <project name>
 iiidevops.org/branch: <git branch name>
