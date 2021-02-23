@@ -6,10 +6,10 @@ iiidevops.org/commit_id: <git commit id>
 iiidevops.org/type: <workload/pod type>
 ```
 
-## type 列表：功能名稱
-1. `web-server`：dpy
-1. `db-server`：db
-1. `db-gui`：db-gui
-1. `scan-checkmarx`：cmx
-1. `test-postman`：pm
-1. `test-webinspect`：wi
+## type 列表
+1. `web-server`
+1. `db-server`
+1. `db-gui`
+1. `scan-checkmarx`
+1. `test-postman`
+1. `test-webinspect`
