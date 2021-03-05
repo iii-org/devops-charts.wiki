@@ -21,9 +21,9 @@ iiidevops.org/service_type: <service type>
 1. `db-server`
 1. `db-gui`
 1. `scan-checkmarx`
+1. `scan-sonarqube`
 1. `test-postman`
 1. `test-webinspect`
-1. `test-sonarqube`
 
 ### Service types:
 1. `web-server`
