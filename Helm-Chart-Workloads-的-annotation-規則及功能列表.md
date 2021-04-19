@@ -14,3 +14,4 @@ iiidevops.org/type: <workload/pod type>
 1. `test-postman`
 1. `test-webinspect`
 1. `test-zap`
+1. `test-sideex`
